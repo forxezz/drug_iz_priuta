@@ -8,8 +8,8 @@ function getResult(quantityText, unitAmount, extraAmount) {
 }
 
 // === 2. Константы для расчёта ===
-const unitValue = 2;
-const extraValue = 3;
+const unitValue = 1200;
+const extraValue = 0;
 
 // === 3. Работа с формой ===
 const form = document.querySelector("form");
